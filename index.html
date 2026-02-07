@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="ja">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ドラゴンライダー・ブラスター</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="page">
+      <header class="hud">
+        <div>
+          <h1>ドラゴンライダー・ブラスター</h1>
+          <p>ドラゴンに乗り、銃で迫る敵を撃ち落とそう！</p>
+        </div>
+        <div class="stats">
+          <span id="score">スコア: 0</span>
+          <span id="health">HP: 100</span>
+        </div>
+      </header>
+
+      <section class="game">
+        <canvas id="gameCanvas" width="960" height="540"></canvas>
+        <div class="overlay" id="overlay">
+          <h2 id="overlayTitle">クリックして開始</h2>
+          <p id="overlayMessage">移動: WASD / 矢印キー　射撃: スペース or クリック</p>
+          <button id="startButton">スタート</button>
+        </div>
+      </section>
+
+      <footer>
+        <p>敵が近づきすぎるとダメージ。ドラゴンを守って生き残ろう。</p>
+      </footer>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>

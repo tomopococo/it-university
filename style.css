@@ -1,0 +1,109 @@
+:root {
+  color-scheme: dark;
+  font-family: "Noto Sans JP", system-ui, sans-serif;
+  background: #0d0f1a;
+  color: #f4f6ff;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: radial-gradient(circle at top, #1b2750, #0d0f1a 55%, #06070d 100%);
+}
+
+.page {
+  width: min(1100px, 95vw);
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.hud {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+}
+
+.hud h1 {
+  font-size: clamp(1.6rem, 2.4vw, 2.4rem);
+  letter-spacing: 0.04em;
+}
+
+.hud p {
+  margin-top: 0.4rem;
+  color: #c9d3ff;
+}
+
+.stats {
+  display: flex;
+  gap: 1rem;
+  font-weight: 600;
+  background: rgba(6, 11, 28, 0.7);
+  border: 1px solid rgba(137, 164, 255, 0.2);
+  padding: 0.75rem 1.1rem;
+  border-radius: 12px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.35);
+}
+
+.game {
+  position: relative;
+  border-radius: 16px;
+  overflow: hidden;
+  border: 1px solid rgba(137, 164, 255, 0.3);
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.5);
+}
+
+#gameCanvas {
+  display: block;
+  width: 100%;
+  height: auto;
+  background: linear-gradient(180deg, #193564 0%, #0a0f20 65%, #0b0f1a 100%);
+}
+
+.overlay {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 0.8rem;
+  background: rgba(8, 12, 28, 0.75);
+  text-align: center;
+  padding: 1.5rem;
+}
+
+.overlay.hidden {
+  display: none;
+}
+
+#startButton {
+  background: #ff7a4e;
+  color: #0b0f1a;
+  border: none;
+  border-radius: 999px;
+  padding: 0.7rem 1.6rem;
+  font-size: 1rem;
+  font-weight: 700;
+  cursor: pointer;
+  box-shadow: 0 10px 20px rgba(255, 122, 78, 0.35);
+}
+
+#startButton:hover {
+  transform: translateY(-1px);
+}
+
+footer {
+  color: #9aa8d6;
+  text-align: center;
+  font-size: 0.95rem;
+}
